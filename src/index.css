@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lato", ui-sans-serif, system-ui, sans-serif;
+
+  --color-charcoal: #2b2b2b;
+  --color-ironclad: #565656;
+  --color-urbanfog: #848484;
+  --color-moonlit: #b3b3b3;
+  --color-cloudveil: #e0e0e0;
+  --color-fog: #f2f2f2;
+  --color-ink: #1a1a1a;
+
+  --color-success: #2e7d4f;
+  --color-success-bg: #e8f4ec;
+  --color-warning: #9a6b00;
+  --color-warning-bg: #faf3dd;
+  --color-danger: #b3261e;
+  --color-danger-bg: #fbeceb;
+  --color-info: #2b5f8a;
+  --color-info-bg: #e8f0f7;
+}
+
+html {
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: var(--color-fog);
+  color: var(--color-charcoal);
+}
